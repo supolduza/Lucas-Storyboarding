@@ -1,0 +1,5 @@
+{
+  "name": "Lucas AI Storyboard",
+  "description": "A visual narrative intelligence system that analyzes voiceover scripts and reference images to generate cinematically consistent AI image prompts and structured storyboards.",
+  "requestFramePermissions": []
+}
